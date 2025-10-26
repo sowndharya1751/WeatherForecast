@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+.page {
+  display: none;
+  height: 100vh;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.active {
+  display: flex;
+}
+
+/* 🔹 Smoothly merged diagonal gradient background */
+#page1 {
+  position: relative;
+  background: linear-gradient(
+    160deg,
+    hwb(0 0% 100% / 0.89) 0%,
+    rgba(38, 65, 78, 0.973) 30%,
+    rgba(59, 142, 175, 0.815) 60%,
+    rgb(0, 77, 100) 100%
+  );
+  color: rgb(243, 188, 6);
+  overflow: hidden;
+}
+
+/* Frosted card */
+.welcome-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 25px;
+  padding: 40px 20px;
+  width: 80%;
+  max-width: 350px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.479);
+}
+
+.welcome-img {
+  width: 100%;
+  border-radius: 100px;
+  margin-bottom: 20px;
+  opacity: 10;
+}
+h1{
+    font-size: 1.5em;
+    font-weight: 700;
+    margin-top: 1%;
+    margin-bottom: 5%;
+}
+h2 {
+  font-size: 1.1em;
+  font-weight: 500;
+  margin-bottom: 25px;
+  color: rgb(0, 0, 0);
+}
+
+button {
+  border: 2px solid rgb(0, 0, 0);
+  background: transparent;
+  color: rgb(0, 0, 0);
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background-color: rgba(224, 220, 206, 0.685);
+}
+
+button:hover {
+  background:rgba(131, 225, 248, 0.274);
+}
+
+
+.back-btn {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.3);
+  border: none;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-size: 1.5em;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+
+/* PAGE 2: Simple weather look */
+#page2 {
+  background: linear-gradient(
+    160deg,
+    hwb(0 0% 100% / 0.89) 0%,
+    rgba(38, 65, 78, 0.973) 30%,
+    rgba(59, 142, 175, 0.815) 60%,
+    rgb(0, 77, 100) 100%
+  );
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+
+.container {
+  background: rgba(255, 255, 255, 0.322);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 1px;
+  border: 0.1px solid #0a0909;
+  margin-top: 10px;
+  background-color:rgba(211, 211, 211, 0.678);
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: 1px solid #0a0909;
+  border-radius: 25px;
+  background-color: rgba(224, 220, 206, 0.685);
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgba(131, 225, 248, 0.274);
+}
+
+.result {
+  margin-top: 20px;
+  color: #0a0909;
+}
